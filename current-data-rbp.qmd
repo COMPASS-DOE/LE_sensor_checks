@@ -53,7 +53,11 @@ WELL_DIMS_FILE <- "ancillary-data/well_dimensions.csv"
 message("Reading ", WELL_DIMS_FILE)
 WELL_DIMS <- readr::read_csv(WELL_DIMS_FILE,
                              comment = "#",
-                             col_types = "ccccddcddddd")
+                             col_types = "cccccddcdddddcc")
+
+# drop replaced sensors flagged as "old" in the notes column
+WELL_DIMS <- WELL_DIMS %>% filter(is.na(gps_notes) | gps_notes != "old")
+
 WELL_DIMS$ground_to_sensor_cm <-
     with(WELL_DIMS, ring_to_pressure_sensor_cm -
              (well_top_to_ground_cm - bolt_to_cap_cm))
@@ -162,7 +166,7 @@ read_datalogger_file <- function(filename, quiet = TRUE, ...) {
     
     # (adding this same problem for DLG Aquatroll_ID, Aquatroll200_ID(2,1),
     #  Aquatroll600_ID) to character.
-    fixcol <- grep("^Aquatroll[0-9]*_ID", colnames(x))
+    fixcol <- grep("^Aquatroll[0-9]*_(ID|Dev)", colnames(x))
     if(length(fixcol) > 0) x[fixcol] <- lapply(x[fixcol], as.character)
     
     info <- tibble(Logger_raw = rep(logger_name, nrow(x)),

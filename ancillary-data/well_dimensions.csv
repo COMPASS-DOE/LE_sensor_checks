@@ -1,6 +1,6 @@
 # From Synop https://docs.google.com/spreadsheets/d/1O4sHvj2FO7EcWEm3WpKEZhFubGn8HCcUsz9EFXhQTXM/edit?gid=0#gid=0 and DLG https://docs.google.com/spreadsheets/d/1kL_bkIf0SlKVKUNQEDZDIbRQ0UiiBgaWeZ6BUnpoIcs/edit?gid=0#gid=0,,,,,,,,,,,,,,
 # The OWC data needs to be fixed -- see #334,,,,,,,,,,,,,,
-Instrument_ID,serial_number,Site,Plot,transect_location,lat,long,gps_notes,well_top_to_ground_cm,ring_to_pressure_sensor_cm,bolt_to_cap_cm,Bolt_to_sensor_depth_cm,Bolt_to_ground_cm,,
+Instrument_ID,serial_number,Site,Plot,transect_location,lat,long,gps_notes,well_top_to_ground_cm,ring_to_pressure_sensor_cm,bolt_to_cap_cm,Bolt_to_sensor_depth_cm,Bolt_to_ground_cm,well,roll-ttype
 C,848306,PTR,W,Wetland,41.501612,-83.044404,RTK-derived,84,170,10,,,,
 B,848529,PTR,TR,Transition,41.501965,-83.045602,RTK-derived,97,342,9.5,,,,
 A,848345,PTR,UP,Upland,41.50151,-83.046113,RTK-derived,89,586,9.5,,,,
@@ -45,8 +45,8 @@ A,1206084,DLG,R2,,,,,100.8,674.4,13,586.6,,RGW4,600
 4,1247284,DLG,F4,,,,,90.7,599,12,520.3,,PW1,200
 1,1244636,DLG,F1,,,,,100,644,12,556,,GW2,200
 2,1247114,DLG,F1,,,,,98,487,12,401,,GW3,200
-1,1247547,DLG,F3,,,,,97,640,12,555,,GW8,200
-2,1243673,DLG,F3,,,,,94.8,607,12,524.2,,GW9,200
+1,1247547,DLG,F3,,,,old,97,640,12,555,,GW8,200
+2,1243673,DLG,F3,,,,old,94.8,607,12,524.2,,GW9,200
 1,1247240,DLG,F2,,,,,99,620,12,533,,GW5,200
 2,1244624,DLG,F2,,,,,99,634,12,547,,GW6,200
 3,1247300,DLG,F1,,,,,97.3,598,12,512.7,,GW10,200
@@ -56,8 +56,8 @@ A,1206084,DLG,R2,,,,,100.8,674.4,13,586.6,,RGW4,600
 2,1247111,DLG,R2,,,,,98.8,648,12,561.2,,RGW6,200
 5,1247091,DLG,F1,,,,,92,647,12,567,,GW14,200
 4,1248177,DLG,F1,,,,,94.7,655,12,572.3,,GW11,200
-3,1244208,DLG,F3,,,,,94.2,649,12,566.8,,GW12,200
-4,1248165,DLG,F3,,,,,95.1,640,12,556.9,,GW13,200
+3,1244208,DLG,F3,,,,old,94.2,649,12,566.8,,GW12,200
+4,1248165,DLG,F3,,,,old,95.1,640,12,556.9,,GW13,200
 6,1247095,DLG,F1,,,,,96.2,639,12,554.8,,GW15,200
 3,1244553,DLG,F2,,,,,96,643,12,559,,GW16,200
 4,1244528,DLG,F2,,,,,93.3,638,12,556.7,,GW17,200
